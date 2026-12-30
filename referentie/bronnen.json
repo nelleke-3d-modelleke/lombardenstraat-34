@@ -205,6 +205,26 @@
    "toestemming": null,
    "opgehaald": "2026-12-30T09:17:20Z",
    "id": "B07"
+  },
+  {
+   "soort": "foto",
+   "titel": "Vier detailfoto's van de begane grond en de balkons, na de verbouwing tot winkelingang op de hoek",
+   "maker": "onbekend (aangeleverd, vermoedelijk van de winkel)",
+   "licentie": "alle rechten voorbehouden, alleen geraadpleegd",
+   "licentie_url": null,
+   "datum": "rond 2025 of 2026",
+   "url": null,
+   "herkomst": "aangeleverd op 30 december 2026; oorspronkelijke plaats en maker niet bekend",
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "feiten"
+   ],
+   "onderdelen": "hoekingang, consoles, plint, portiek, tegels, glas-in-lood, kleur van de baksteen",
+   "toestemming": null,
+   "opgehaald": "2026-12-30T10:20:00Z",
+   "id": "B08"
   }
  ]
 }
