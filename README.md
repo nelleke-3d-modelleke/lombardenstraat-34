@@ -18,7 +18,7 @@ Het bouwdossier uit 1924 (aanvraag, beschrijving, tekening en vergunning) en vie
 
 ## Maten
 - Gevels, erker, balkons en topgevel: twee foto's van rond 2025 en een van 1974 samen teruggerekend, met de laserhoogte als schaal. Ongeveer 5 tot 10 cm.
-- Omtrek: gebouwenregister (BAG). Nok, dakhelling en dakkapellen: laserhoogte (AHN) en luchtfoto's.
+- Omtrek: gebouwenregister (BAG). Nok en dakhelling: laserhoogte (AHN) en de foto's; die verschillen onderling ongeveer 20 cm, het model zit ertussenin. Dakkapellen, dakramen en schoorsteen: teruggerekend van de foto's.
 - Deuren aan het dakterras achter: bouwtekening uit 1924.
 
 ## Aangenomen
