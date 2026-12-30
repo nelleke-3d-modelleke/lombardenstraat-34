@@ -263,6 +263,25 @@
    "toestemming": null,
    "opgehaald": "2026-12-30T11:00:00Z",
    "id": "B10"
+  },
+  {
+   "soort": "tekst",
+   "titel": "Bevolkingsregister Bergen op Zoom 1900-1920, deel 29 V, blad 219 (archief boz-0032, inventarisnummer 182)",
+   "maker": "Gemeente Bergen op Zoom; West-Brabants Archief",
+   "licentie": "alle rechten voorbehouden, alleen geraadpleegd",
+   "licentie_url": null,
+   "datum": "1900-1920",
+   "url": "https://westbrabantsarchief.nl/",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "feiten"
+   ],
+   "onderdelen": "geboortedatum, beroep en adres van Antonie Vriens",
+   "toestemming": null,
+   "opgehaald": "2026-12-30T12:30:00Z",
+   "id": "B11"
   }
  ]
 }
