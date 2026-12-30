@@ -1,7 +1,7 @@
 {
  "ontwerpers": [
   {
-   "naam": "onbekend",
+   "naam": "Antonie Vriens (volgens inventarisatie uit 1993)",
    "rol": "architect"
   }
  ],
@@ -225,6 +225,44 @@
    "toestemming": null,
    "opgehaald": "2026-12-30T10:20:00Z",
    "id": "B08"
+  },
+  {
+   "soort": "tekst",
+   "titel": "Cultuurhistorische Inventarisatie Noord-Brabant (MIP), gemeente Bergen op Zoom, blz. 42: Parade 16",
+   "maker": "Provincie Noord-Brabant",
+   "licentie": "alle rechten voorbehouden, alleen geraadpleegd",
+   "licentie_url": null,
+   "datum": "1993",
+   "url": "https://020apps.nl/mip/beschrijvingen/Bergen%20op%20Zoom.pdf",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "feiten"
+   ],
+   "onderdelen": "architect en bouwjaar",
+   "toestemming": null,
+   "opgehaald": "2026-12-30T11:00:00Z",
+   "id": "B09"
+  },
+  {
+   "soort": "tekst",
+   "titel": "Beschrijving van architectuurstijlen, achtergrondinformatie bij de Welstandsnota",
+   "maker": "Gemeente Den Haag",
+   "licentie": "alle rechten voorbehouden, alleen geraadpleegd",
+   "licentie_url": null,
+   "datum": "2017",
+   "url": "https://repository.officiele-overheidspublicaties.nl/externebijlagen/exb-2018-16431/currentItem",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "feiten"
+   ],
+   "onderdelen": "kenmerken van de overgangsarchitectuur",
+   "toestemming": null,
+   "opgehaald": "2026-12-30T11:00:00Z",
+   "id": "B10"
   }
  ]
 }

@@ -6,7 +6,7 @@
 
 ![lombardenstraat-34](renders/geheel.png)
 
-Hoekpand op de hoek van de Lombardenstraat en het Zuivelplein in Bergen op Zoom, vroeger Parade 6. Aannemer Antonie Vriens kreeg op 14 februari 1924 vergunning om het oude huis Zuivelplein 7 af te breken en hier een "heerenhuis" te bouwen. Volgens het West-Brabants Archief was het de ambtswoning van de directeur van het postkantoor; later zat er een woningbureau in en nu is het een winkel. Het bouwdossier noemt geen architect; Vriens ondertekende de tekening zelf. Baksteen met banden van siertegels, een afgeschuinde hoek met topgevel, een erker en twee balkons.
+Hoekpand op de hoek van de Lombardenstraat en het Zuivelplein in Bergen op Zoom, vroeger Parade 6. Aannemer Antonie Vriens kreeg op 14 februari 1924 vergunning om het oude huis Zuivelplein 7 af te breken en hier een "heerenhuis" te bouwen. Volgens het West-Brabants Archief was het de ambtswoning van de directeur van het postkantoor; later zat er een woningbureau in en nu is het een winkel. Het bouwdossier noemt geen architect, maar Vriens ondertekende de tekening zelf en een provinciale inventarisatie uit 1993 noemt hem als architect. De stijl past het best bij late overgangsarchitectuur; dat is onze eigen indeling. Baksteen met banden van siertegels, een afgeschuinde hoek met topgevel, een erker en twee balkons.
 
 Het model toont de buitenkant in twee standen: **nu** (met de winkelingang die pas sinds kort op de hoek zit, zonder reclame) en **rond 1975**. Het interieur zit er niet in. In FreeCAD zet je de groep `B Nu` uit en `C Rond 1975` aan.
 
@@ -14,7 +14,7 @@ Het model toont de buitenkant in twee standen: **nu** (met de winkelingang die p
 - `scripts/`: `bouw.sh`, `inkleuren.py`, `renders.sh`. In de grijze omgeving staan de Peperbus en de Sint-Gertrudiskerk als vereenvoudigde versie van ons [eigen model](https://github.com/nelleke-3d-modelleke/peperbus) (`kerk_grijs.py`).
 
 ## Bronnen
-Het bouwdossier uit 1924 (aanvraag, beschrijving, tekening en vergunning) en vier foto's uit 1974 tot 1976 van Dick de Boer, Louis Weijs en Ben Steffen, allemaal in het West-Brabants Archief, twee foto's van rond 2025, vier recente detailfoto's, laserhoogte, luchtfoto's en gebouwenregister. De tekening en de foto's zijn alleen geraadpleegd en staan niet in deze repo. De volledige lijst met makers, licenties en ophaaldatum staat in [`referentie/RECHTEN.md`](referentie/RECHTEN.md).
+Het bouwdossier uit 1924 (aanvraag, beschrijving, tekening en vergunning) en vier foto's uit 1974 tot 1976 van Dick de Boer, Louis Weijs en Ben Steffen, allemaal in het West-Brabants Archief, twee foto's van rond 2025, vier recente detailfoto's, laserhoogte, luchtfoto's en gebouwenregister. Voor architect en stijl: de cultuurhistorische inventarisatie van Bergen op Zoom (1993) en een stijlbeschrijving van de gemeente Den Haag (2017). De tekening en de foto's zijn alleen geraadpleegd en staan niet in deze repo. De volledige lijst met makers, licenties en ophaaldatum staat in [`referentie/RECHTEN.md`](referentie/RECHTEN.md).
 
 ## Maten
 - Gevels, erker, balkons en topgevel: twee foto's van rond 2025 en een van 1974 samen teruggerekend, met de laserhoogte als schaal. Ongeveer 5 tot 10 cm.
