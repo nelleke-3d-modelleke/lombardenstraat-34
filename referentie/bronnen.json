@@ -1,0 +1,210 @@
+{
+ "ontwerpers": [
+  {
+   "naam": "onbekend",
+   "rol": "architect"
+  }
+ ],
+ "bronnen": [
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "AHN",
+   "titel": "Actueel Hoogtebestand Nederland (DSM en DTM, 0,5 m)",
+   "maker": "Het Waterschapshuis / Rijkswaterstaat",
+   "licentie": "CC0",
+   "licentie_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&request=GetCapabilities",
+   "onderdelen": "hoogtes, erf en begroeiing",
+   "opgehaald": "2026-12-29T21:12:49Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "LUCHT",
+   "titel": "Luchtfoto's 2026, 2025, 2024",
+   "maker": "Beeldmateriaal Nederland",
+   "licentie": "CC BY 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by/4.0/deed.nl",
+   "naamsvermelding": "Beeldmateriaal.nl, via PDOK (uitsnede)",
+   "url": "https://www.beeldmateriaal.nl/",
+   "onderdelen": "plattegrond en daken",
+   "opgehaald": "2026-12-29T21:12:49Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "3DBAG",
+   "titel": "3DBAG, gebouwen lod 2.2",
+   "maker": "3D geoinformation research group (TU Delft) en 3DGI",
+   "licentie": "CC BY 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by/4.0/",
+   "naamsvermelding": "© 3DBAG by 3D geoinformation research group and 3DGI",
+   "url": "https://docs.3dbag.nl/en/copyright/",
+   "onderdelen": "buurpanden in de renders en het eerste blokmodel",
+   "opgehaald": "2026-12-29T21:12:49Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "BAG",
+   "titel": "Basisregistratie Adressen en Gebouwen (via 3DBAG en PDOK Locatieserver)",
+   "maker": "Kadaster",
+   "licentie": "CC0",
+   "licentie_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "url": "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&request=GetCapabilities",
+   "onderdelen": "omtrek",
+   "opgehaald": "2026-12-29T21:12:49Z"
+  },
+  {
+   "soort": "foto",
+   "titel": "Lombardenstraat, voormalig woningbureau (SLOM018)",
+   "maker": "Dick de Boer / West-Brabants Archief",
+   "licentie": "alle rechten voorbehouden, alleen geraadpleegd",
+   "licentie_url": null,
+   "datum": "1974",
+   "url": "https://westbrabantsarchief.nl/collectie/beeldbank/detail/9992d441-65d7-4bcc-955d-334def324a46",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "gevel Lombardenstraat, stand rond 1975",
+   "toestemming": null,
+   "opgehaald": "2026-12-30T09:12:21Z",
+   "id": "B01"
+  },
+  {
+   "soort": "foto",
+   "titel": "Lombardenstraat, voorheen Parade 6 en 16 (SLOM014)",
+   "maker": "Louis Weijs / West-Brabants Archief",
+   "licentie": "alle rechten voorbehouden, alleen geraadpleegd",
+   "licentie_url": null,
+   "datum": "1976",
+   "url": "https://westbrabantsarchief.nl/collectie/beeldbank/detail/f20928dc-6c3a-4dce-8b48-c9744156916e",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "voorbeeld",
+    "feiten"
+   ],
+   "onderdelen": "stand rond 1975",
+   "toestemming": null,
+   "opgehaald": "2026-12-30T09:12:22Z",
+   "id": "B02"
+  },
+  {
+   "soort": "foto",
+   "titel": "Lombardenstraat, voordeur met huisnummers 6 en 16 (SLOM010)",
+   "maker": "Dick de Boer / West-Brabants Archief",
+   "licentie": "alle rechten voorbehouden, alleen geraadpleegd",
+   "licentie_url": null,
+   "datum": "1975",
+   "url": "https://westbrabantsarchief.nl/collectie/beeldbank/detail/ec2bee4f-f3fa-43cb-983e-c88928bb3b42",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "voorbeeld",
+    "feiten"
+   ],
+   "onderdelen": "voordeur en tegelwand, stand rond 1975",
+   "toestemming": null,
+   "opgehaald": "2026-12-30T09:12:22Z",
+   "id": "B03"
+  },
+  {
+   "soort": "foto",
+   "titel": "Lombardenstraat (SLOM019)",
+   "maker": "Ben Steffen / West-Brabants Archief",
+   "licentie": "alle rechten voorbehouden, alleen geraadpleegd",
+   "licentie_url": null,
+   "datum": "1974",
+   "url": "https://westbrabantsarchief.nl/collectie/beeldbank/detail/7b0dff02-af33-4dd6-bfef-b1ec213afa40",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "voorbeeld"
+   ],
+   "onderdelen": "stand rond 1975",
+   "toestemming": null,
+   "opgehaald": "2026-12-30T09:12:22Z",
+   "id": "B04"
+  },
+  {
+   "soort": "foto",
+   "titel": "Artikel over de winkel, april 2025",
+   "maker": "vastgoeddata.nl",
+   "licentie": "alle rechten voorbehouden, alleen geraadpleegd",
+   "licentie_url": null,
+   "datum": "2025",
+   "url": "https://www.vastgoeddata.nl/article/c38e27ed-2426-11f0-8f96-464e1662e283/blended-boetiek-naar-de-parade-in-bergen-op-zoom",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "feiten"
+   ],
+   "onderdelen": "huidig gebruik",
+   "toestemming": null,
+   "opgehaald": "2026-12-30T09:12:32Z",
+   "id": "B05"
+  },
+  {
+   "soort": "bouwtekening",
+   "titel": "Bouwdossier NL-0748-00061785: aanvraag, beschrijving, bouwtekening en vergunning nr. 51 voor een heerenhuis, Zuivelplein 7 hoek Parade",
+   "maker": "Antonie Vriens (aannemer) en gemeente Bergen op Zoom; West-Brabants Archief",
+   "licentie": "alle rechten voorbehouden, alleen geraadpleegd",
+   "licentie_url": null,
+   "datum": "1924",
+   "url": "https://bouwdossiers.westbrabantsarchief.nl/",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "feiten"
+   ],
+   "onderdelen": "achtergevel, hoofdvorm, indeling, aannemer en jaar",
+   "toestemming": null,
+   "opgehaald": "2026-12-30T09:17:20Z",
+   "id": "B06"
+  },
+  {
+   "soort": "foto",
+   "titel": "Twee foto's van het pand vanaf het Zuivelplein, rond 2025",
+   "maker": "onbekend (aangeleverd, vermoedelijk verkoop- of verhuurfoto's)",
+   "licentie": "alle rechten voorbehouden, alleen geraadpleegd",
+   "licentie_url": null,
+   "datum": "rond 2025",
+   "url": null,
+   "herkomst": "aangeleverd op 30 december 2026; oorspronkelijke plaats en maker niet bekend",
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "feiten"
+   ],
+   "onderdelen": "gevels, erker, balkons, topgevel, loggia",
+   "toestemming": null,
+   "opgehaald": "2026-12-30T09:17:20Z",
+   "id": "B07"
+  }
+ ]
+}
