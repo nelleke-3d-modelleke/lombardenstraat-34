@@ -192,7 +192,7 @@ kap(FL.bij(B1),*g3,GH[1])
 ZT=2690; quo=blok(*PO,0,2900); Q3=sbox(g3[0]-320,GH[0]-110,g3[1]+320,GH[1]+380)
 F('muur (voegkleur)','voeg',pp(P.difference(uu([sbox(*o) for o in og+[o3]]+[sbox(PO[0]-110,-10,PO[1]+110,2900)])),0,300)); weg=[sbox(*o) for o in og]+rand+quo
 KQ=sbox(9500,-300,XR*1000,4080); F.steen(P.difference(uu(weg+[KQ])))      # KQ: muurvak achter de regenpijp; het raam rechts was er in 1975 nog niet, dus per stand een eigen metselwerk zonder naad
-F.bij(B1).steen(KQ.difference(uu(weg+[sbox(*o3)])),GB); VLK.pop()
+nV=len(VLK); F.bij(B1).steen(KQ.difference(uu(weg+[sbox(*o3)])),GB); del VLK[nV:]      # beide lagen (muur en plint) vrijgeven voor stand 1975
 FC=F.bij(C1); FC('gevel - dichte muur','voeg',pp(sbox(*o3),0,300)); FC.steen(KQ.difference(uu(weg)),GC)
 sp=[(o[0],o[2],o[1],o[3]) for o in og[:4]]+[(PO[0]-230,PO[1]+230,-9,2900)]; kapo=[(a-307,b+307,z-30,z+380) for (a,b),z in((g1,GH[1]),(g2,GH[1]),(v1,VH[1]),(v2,VH[1]))]; LAG=[(*TG,1),(*DG,0),(*TV,1),(*DV,0)]; ERo=[(ER[0]-60,ER[1]+60,3150,6500)]
 banden(F,2152,g3[0]-320,sp+kapo+ERo,LAG); banden(F,g3[1]+320,XR*1000,sp,LAG[:2]); banden(F,g3[0]-320,XR*1000,sp+kapo,LAG[2:])
@@ -229,24 +229,46 @@ f=F.bij(B1); K=sbox(PO[0],175,PO[1],ZT); f('winkeldeur - kozijn',WIT,pp(ring(K,7
 for a,b in((PO[0]+75,m-3),(m+3,PO[1]-75)): R=sbox(a,190,b,2290); f('winkeldeur',WIT,pp(ring(R,105),490,545)); f('winkeldeur - glas','glas',pp(sbox(a+100,640,b-100,2190),515,521)); f('winkeldeur - onderpaneel',WIT,box(a+100,b-100,505,540,285,645),pp(ring(sbox(a+135,330,b-135,600),22),494,508))
 f('winkeldeur - bovenlicht','glas',box(PO[0]+70,PO[1]-70,515,521,2375,ZT-70)); f('winkeldeur - stijl in het bovenlicht',WIT,box(m-34,m+34,470,575,2375,ZT-70))
 f('huisnummer 34 - bordje','staal',box(PO[1]+252,PO[1]+352,-26,-8,1500,1640)); f.m('huisnummer 34 - cijfers','zwart',pm([letters('34',PO[1]+302,1570,56)],-31,-25))
-# 1975: eiken deur met drie panelen en kijkruitje, zijlicht op een tegelwandje, bovenlicht (foto's 1974 en 1975)
-f=FC; xd=7520; f('voordeur - kozijn','kozijnwit',pp(sbox(PO[0],175,PO[1],ZT).difference(uu([sbox(xd+45,190,PO[1]-70,2360),sbox(xd+45,2440,PO[1]-70,ZT-65),sbox(PO[0]+40,1560,xd-45,2380),sbox(PO[0]+40,2440,xd-45,ZT-65),sbox(PO[0],175,xd-30,1500)])),470,580))
-a,b=xd+48,PO[1]-73; m=(a+b)/2; w=(b-a); f('voordeur - blad','deureik',box(a,b,505,555,192,2357)); pan=[sbox(a+w*.09,340,a+w*.37,2050),sbox(b-w*.37,340,b-w*.09,2050),sbox(a+w*.09,2130,b-w*.09,2270)]; f('voordeur - lijsten','deureik',*[pp(ring(p,24),488,508) for p in pan]); f('voordeur - kijkruit','nacht',box(m-32,m+32,496,512,1500,1980)); f('voordeur - kijkruit lijst','deureik',pp(ring(sbox(m-58,1470,m+58,2010),24),486,508))
-for c in(a+w*.23,b-w*.23): f.m('voordeur - snijwerk','deurzwart',pm([sbox(c-w*.1,1960,c+w*.1,1985)]+[uu([LS([(c+dx,1700+dz),(c+dx,1880+dz)]).buffer(4),LS([(c+dx-28,1835+dz),(c+dx,1880+dz),(c+dx+28,1835+dz)]).buffer(4)]) for dx,dz in((0,40),(-w*.08,-40),(w*.08,-40))],485,506))
-f('voordeur - knop','staal',Part.makeSphere(36,V(a+62,455,1180)),Part.makeCylinder(20,60,V(a+62,455,1180),V(0,1,0)),Part.makeCylinder(24,14,V(a+62,494,1000),V(0,1,0)))
-for R in(sbox(PO[0]+40,1560,xd-45,2380),sbox(PO[0]+40,2440,xd-45,ZT-65),sbox(xd+45,2440,PO[1]-70,ZT-65)): lood(f,R,'voordeur',525)
-X0,X1=PO[0],xd-30; lh=60.2; LG=['g','R','g','A','A','A','w','w','A','A','A','g','M','g']      # van boven naar beneden: grijs, ruitjes, blokken met ruit en streepjes, wit
-q=[]; qd=[]; f('tegelwand naast de deur - voeg','voeg',box(X0,X1,476,560,175,1500))
-for j in range(22):
-    b=1498-j*lh; a=b-lh+4; k=LG[j] if j<len(LG) else 'd'; n=4; bt=(X1-X0)/n
-    for i in range(n+(j%2)):
-        u=max(X0,X0+(i-(.5 if j%2 else 0))*bt)+2; v=min(X1,X0+(i+1-(.5 if j%2 else 0))*bt)-2
-        if v-u>8: f('tegelwand naast de deur - steen',{'g':'tegeldonker','d':'tegeldonker'}.get(k,'tegeldonker' if k=='A' and i>=n-1+(j%2) else 'tegellicht'),box(u,v,470,480,a,b))
-    if k=='R': q+=rijtegel(X0,X1,a,b,'R',90)
-    if k=='M': q+=rijtegel(X0,X1,a,b,'M',110)
-    if k=='A': q+=rijtegel(X0+2,X0+bt*2,a,b,'M',bt)
-    if k=='d' and (j-len(LG))%2==0: qd+=[sbox(X0+(i+.5)*(X1-X0)/4-26,a+3,X0+(i+.5)*(X1-X0)/4+26,b-3) for i in range(4)]
-f.m('tegelwand naast de deur - patroon','tegeldonker',pm(q,466,471)); f.m('tegelwand naast de deur - lichte blokjes','tegellicht',pm(qd,466,471)); f('huisnummerbord','kozijnwit',box(PO[1]+250,PO[1]+430,-24,-10,1660,1840),box(PO[1]+232,PO[1]+448,-24,-10,1470,1650)); f.m('huisnummerbord - cijfers','zwart',pm([letters('6',PO[1]+340,1750,120),letters('16',PO[1]+340,1560,120)],-28,-22))
+# cijfers van de bordjes 6 en 16, nagetekend van de deurfoto uit 1975 (dunne ronde cijfers, geen lettertype); u,v = beeldpunten in die foto
+Point=shapely.Point; nu=lambda u,v:(PO[1]+(u-350)/.570,1482-(v-47)/.576); zes=lambda cu,cv,tu,tv:uu([Point(nu(cu,cv)).buffer(21.4,24).difference(Point(nu(cu,cv)).buffer(14.2,24)),LS([nu(tu,tv),nu(cu-5.2,cv-13.2),nu(cu-8.6,cv-5.5),nu(cu-10,cv)]).buffer(3.6,cap_style=2,join_style=1)])
+NR=[zes(451,84.5,459.6,55),zes(456.5,140,461.2,110.5),uu([LS([nu(436.7,110.7),nu(436.7,152.7)]).buffer(3.6,cap_style=2),Polygon([nu(434.8,110.7),nu(438.7,110.7),nu(438.7,120),nu(430,120),nu(430,115.6),nu(432.5,114.6)])])]+[Point(nu(*p)).buffer(r) for *p,r in((428.5,77,3.),(473,75.5,3.),(422,132.5,4.2),(476,132,4.2))]
+# 1975: smalle eiken deur in het midden, met aan beide kanten een zijlicht op een tegelwandje, bovenlicht (gevelfoto 1976: deur 0,91 m, bovenkant ca. 2,24 m; deurfoto 1975: panelen, snijwerk, tegellagen)
+f=FC; m=sum(PO)/2; a,b=m-455,m+455; ZD=2240; TR=1416; kz=78; ZL=[(PO[0],a-kz),(b+kz,PO[1])]      # ZD: bovenkant deur, TR: bovenkant tegelwandje, ZL: de twee zijlichten
+f('voordeur - kozijn','kozijnwit',pp(sbox(PO[0],175,PO[1],ZT).difference(uu([sbox(a,190,b,ZD),sbox(a,ZD+75,b,ZT-60)]+[sbox(u+38,1575,v-22 if u<m else v-38,2190) if u<m else sbox(u+22,1575,v-38,2190) for u,v in ZL]+[sbox(u+38,ZD+75,v-22,ZT-60) if u<m else sbox(u+22,ZD+75,v-38,ZT-60) for u,v in ZL]+[sbox(u,175,v,TR) for u,v in ZL])),470,580))
+pmid=(m-190,m+190); pan=[sbox(c-120,340,c+120,1649) for c in pmid]+[sbox(c-120,1722,c+120,2070) for c in pmid]
+# lijstwerk en houtsnijwerk, nagemeten op de deurfoto uit 1975: dunne lijn, bolle lijst, diepe schaduwgroef; de panelen liggen 2 cm terug in de deur [Ben, 31-12-2026] en het snijwerk is in het paneel gestoken
+inw=lambda p,d:p.buffer(-d,join_style=2); kr=sbox(m-35,1303,m+35,1578); f('voordeur - blad','deureik',pp(sbox(a,192,b,ZD).difference(uu([inw(p,17) for p in pan]+[kr])),505,555)); f('voordeur - verzonken paneel','deureik',*[pp(inw(p,12),525,545) for p in pan]); f('voordeur - lijsten','deureik',*[pp(ring(p,17),496,528) for p in pan])
+f.m('voordeur - groeven (opschrift)','deurzwart',pm([p.buffer(5,join_style=2).difference(p) for p in pan]+[sbox(a+62,192,a+69,ZD)],502,506)); f.m('voordeur - groeven (opschrift)','deurzwart',pm([inw(p,17).difference(inw(p,25)) for p in pan],522,526))
+streep=lambda P,b=2.8:LS(P).buffer(b,cap_style=1,join_style=1); T0=1632
+def pijl(x,z,t,b=22):
+    """pijlpunt met steel en een ruitje onderaan; z: punt, t: midden van het ruitje"""
+    return [uu([streep([(x-b,z-21),(x,z),(x+b,z-21)],3.4),streep([(x,z),(x,t)],2.4),RT_(x,t,9.5,13)])]
+snw=[]
+for c in pmid:
+    zb,zo=T0-31,T0-62; k=sbox(c-78,zo,c+78,zb); snw+=[k.buffer(2.6,join_style=2).difference(k.buffer(-2.6,join_style=2))]      # bandje onder de lijst
+    snw+=[sbox(c+(i-3.5)*15-4.2,zo+8,c+(i-3.5)*15+4.2,zb-8) for i in range(8)]                                              # acht ingestoken blokjes
+    snw+=pijl(c,T0-75,T0-131)
+    for e in(-1,1): snw+=[streep([(c+e*78,zo),(c+e*78,T0-164)],2.2)]+pijl(c+e*78,T0-164,T0-220)
+f.m('voordeur - snijwerk (opschrift)','deurzwart',pm(snw,522,526))
+f('voordeur - kijkruit','nacht',box(m-36,m+36,548,554,1302,1579)); f('voordeur - kijkruit binnenlijst','deureik',box(m-20,m-13,536,549,1336,1578)); f('voordeur - kijkruit binnenlijst','deureik',Part.Face(Part.makePolygon([V(m-35,512,1303),V(m-35,548,1303),V(m-35,548,1342),V(m-35,512,1303)])).extrude(V(70,0,0))); f.m('voordeur - kijkruit rand (opschrift)','deurzwart',pm([sbox(m-40,1298,m+40,1583).difference(sbox(m-35,1303,m+35,1578))],502,506))      # diep verzonken ruitje, onderin een schuin randje
+f('voordeur - knop','staal',Part.makeSphere(34,V(a+108,450,1100)),Part.makeCylinder(39,10,V(a+108,494,1100),V(0,1,0)),Part.makeCylinder(20,60,V(a+108,450,1100),V(0,1,0)),Part.makeCylinder(20,14,V(a+108,494,940),V(0,1,0)))
+for u,v in ZL:
+    g0,g1_=(u+38,v-22) if u<m else (u+22,v-38); lood(f,sbox(g0,1575,g1_,2190),'voordeur',525); lood(f,sbox(g0,ZD+75,g1_,ZT-60),'voordeur',525)
+lood(f,sbox(a,ZD+75,b,ZT-60),'voordeur',525); lh=61.; LG=['g','R','g','A','A','w','A','A','A','w','A','A','g','M','g']      # tegellagen van boven naar beneden: grijs, ruitjes, blokken met ruit en streepjes, wit
+q=[]; qd=[]
+for X0,X1 in ZL:
+    f('tegelwand naast de deur - voeg','voeg',box(X0,X1,476,560,175,TR))
+    for j in range(21):
+        z1_=TR-2-j*lh; z0_=z1_-lh+4; k=LG[j] if j<len(LG) else 'd'; n=4; bt=(X1-X0)/n
+        if z0_<180: break
+        for i in range(n+(j%2)):
+            u=max(X0,X0+(i-(.5 if j%2 else 0))*bt)+2; v=min(X1,X0+(i+1-(.5 if j%2 else 0))*bt)-2
+            if v-u>8: f('tegelwand naast de deur - steen',{'g':'tegeldonker','d':'tegeldonker'}.get(k,'tegeldonker' if k=='A' and i>=n-1+(j%2) else 'tegellicht'),box(u,v,470,480,z0_,z1_))
+        if k=='R': q+=rijtegel(X0,X1,z0_,z1_,'R',58)
+        if k=='M': q+=rijtegel(X0,X1,z0_,z1_,'M',95)
+        if k=='A': q+=rijtegel(X0+2,X0+bt*2,z0_,z1_,'M',bt)
+        if k=='d' and (j-len(LG))%2==0: qd+=[sbox(X0+(i+.5)*(X1-X0)/4-26,z0_+3,X0+(i+.5)*(X1-X0)/4+26,z1_-3) for i in range(4)]
+f.m('tegelwand naast de deur - patroon','tegeldonker',pm(q,466,471)); f.m('tegelwand naast de deur - lichte blokjes','tegellicht',pm(qd,466,471)); f('huisnummerbord','kozijnwit',box(PO[1]+130,PO[1]+222,-24,-10,1386,1482),box(PO[1]+118,PO[1]+232,-24,-10,1286,1383)); f.m('huisnummerbord - cijfers','zwart',pm(NR,-28,-22))
 f('bord woningbureau','zwart',box(6060,6390,-26,-10,1560,1920)); f.m('bord woningbureau - regels','kozijnwit',pm([sbox(6225-w_/2,z,6225+w_/2,z+13) for z,w_ in((1860,190),(1825,230),(1770,150),(1740,220),(1710,240),(1680,170),(1635,120))],-29,-24)); f('straatnaambord','zwart',box(2030,2330,-24,-8,3060,3130)); f.m('straatnaambord - letters','kozijnwit',pm([letters('PARADE',2180,3095,40)],-27,-22))
 # erker boven het portiek
 D=650; F('erker - luifel',BET,profiel([(60,3180),(-790,3180),(-815,3230),(-815,3290),(-880,3340),(-880,3420),(60,3450)],ER[0]-90,ER[1]+190)); [console(F,x,3180,600,560,150,nm='erker - consoles') for x in(ER[0]+90,ER[1]-60)]
