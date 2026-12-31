@@ -14,17 +14,21 @@ Het model toont de buitenkant in twee standen: **nu** (met de winkelingang die p
 - `scripts/`: `bouw.sh`, `inkleuren.py`, `renders.sh`. In de grijze omgeving staan de Peperbus en de Sint-Gertrudiskerk als vereenvoudigde versie van ons [eigen model](https://github.com/nelleke-3d-modelleke/peperbus) (`kerk_grijs.py`).
 
 ## Bronnen
-Het bouwdossier uit 1924 (aanvraag, beschrijving, tekening en vergunning) en vier foto's uit 1974 tot 1976 van Dick de Boer, Louis Weijs en Ben Steffen, allemaal in het West-Brabants Archief, twee foto's van rond 2025, vier recente detailfoto's, laserhoogte, luchtfoto's en gebouwenregister. Voor architect en stijl: de cultuurhistorische inventarisatie van Bergen op Zoom (1993) en een stijlbeschrijving van de gemeente Den Haag (2017). De tekening en de foto's zijn alleen geraadpleegd en staan niet in deze repo. De volledige lijst met makers, licenties en ophaaldatum staat in [`referentie/RECHTEN.md`](referentie/RECHTEN.md).
+Het bouwdossier uit 1924 (aanvraag, beschrijving, tekening en vergunning) en vier foto's uit 1974 tot 1976 van Dick de Boer, Louis Weijs en Ben Steffen, allemaal in het West-Brabants Archief, twee foto's van rond 2025, vier recente detailfoto's, zeven eigen foto's uit december 2026, laserhoogte, luchtfoto's en gebouwenregister. Voor architect en stijl: de cultuurhistorische inventarisatie van Bergen op Zoom (1993) en een stijlbeschrijving van de gemeente Den Haag (2017). De tekening en de foto's van anderen zijn alleen geraadpleegd; alle foto's blijven buiten deze repo. De volledige lijst met makers, licenties en ophaaldatum staat in [`referentie/RECHTEN.md`](referentie/RECHTEN.md).
 
 ## Maten
 - Gevels, erker, balkons en topgevel: twee foto's van rond 2025 en een van 1974 samen teruggerekend, met de laserhoogte als schaal. Ongeveer 5 tot 10 cm.
 - Omtrek: gebouwenregister (BAG). Nok en dakhelling: laserhoogte (AHN) en de foto's; die verschillen onderling ongeveer 20 cm, het model zit ertussenin. Dakkapellen, dakramen en schoorsteen: teruggerekend van de foto's.
 - Hoekbalkon: vijfzijdige vorm uit de bouwtekening van 1924, maten passend gemaakt op twee foto's.
 - Hoekingang, consoles, plint, portiek met ronde hoekstenen en kleur van de baksteen: naar de detailfoto's, maten geschat.
-- Deuren aan het dakterras achter: bouwtekening uit 1924.
+- Hoeken van de topgevel: penant met ronde staven en een waaier van zeven steenlagen, naar een eigen foto en twee foto's vanaf het plein; maten geschat.
+- Dakkapellen, vierkante regenpijpen en het houtsnijwerk van de loggia (motief in de balken, schoren, klossen): naar de eigen foto's, maten geschat.
+- Loggia, tegelpatronen, goot, lantaarn en kleur van de baksteen: naar de eigen foto's, maten geschat.
+- Deuren aan het dakterras: bouwtekening uit 1924, op hoofdlijnen bevestigd door een eigen foto. Rolluiken, stalen terrashek en de openingen onder het terras komen van die foto, maten geschat.
 
 ## Aangenomen
-- In de loggia zitten tegels (waarneming ter plaatse) en lichte zijwanden (foto). De hoogte van de tegelband daar is aangenomen: gelijk aan de band in de gevel.
+- Het onderste deel van de pui in de loggia, dat achter het balkonhek schuilgaat.
+- Het terrashek rond 1975: volgens de bouwtekening. Het onderste deel van de zijopeningen onder het terras, dat achter een poort zit. Die poort zelf staat niet in het model, net als het groene net dat nu om de balkons hangt.
 - De achtergevel volgt de bouwtekening. Of hij precies zo is gebouwd, is niet te controleren. Op andere plekken week de bouw af: de erker was getekend als balkon.
 - De lage achterbouw en het deel van de zijkant dat vanaf de straat niet te zien is.
 - De indeling van de deur in het portiek aan de Lombardenstraat en het onderste deel van de hoekdeur, dat op de foto's niet te zien is.

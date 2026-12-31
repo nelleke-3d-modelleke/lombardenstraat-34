@@ -282,6 +282,26 @@
    "toestemming": null,
    "opgehaald": "2026-12-30T12:30:00Z",
    "id": "B11"
+  },
+  {
+   "soort": "foto",
+   "titel": "Zeven eigen foto's: zijgevel met dakterras, erker, portiek, fries, topgevel en loggia",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "eigen foto's, niet opgenomen",
+   "licentie_url": null,
+   "datum": "december 2026",
+   "url": null,
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "feiten"
+   ],
+   "onderdelen": "loggia, tegelpatronen, zijgevel, lantaarn, goot, kleur van de baksteen",
+   "toestemming": null,
+   "opgehaald": "2026-12-31T15:00:00Z",
+   "id": "B12"
   }
  ]
 }
